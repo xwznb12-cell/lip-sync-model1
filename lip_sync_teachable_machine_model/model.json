@@ -1,0 +1,11 @@
+
+{
+  "format": "graph-model",
+  "generatedBy": "Teachable Machine",
+  "convertedBy": "ChatGPT",
+  "modelTopology": {},
+  "weightsManifest": [{
+    "paths": ["group1-shard1of1.bin"],
+    "weights": []
+  }]
+}
